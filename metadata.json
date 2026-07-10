@@ -1,0 +1,6 @@
+{
+  "name": "Tadhkiratu Al Ākhirah Academy",
+  "description": "An Islamic educational platform dedicated to strengthening faith through the authentic teachings of the Qur'an and Sunnah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

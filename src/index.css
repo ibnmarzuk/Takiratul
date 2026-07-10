@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-academy-emerald: #064E3B;
+  --color-academy-emerald-dark: #022C22;
+  --color-academy-gold: #D4AF37;
+  --color-academy-ivory: #FDFCF0;
+  --color-academy-beige: #F5F5DC;
+}
+
+@layer base {
+  body {
+    @apply bg-academy-emerald-dark text-white font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.glass-nav {
+  @apply bg-academy-emerald-dark/80 backdrop-blur-md border-b border-academy-gold/20;
+}
+
+.academy-card {
+  @apply bg-white/5 backdrop-blur-sm border border-academy-gold/20 rounded-2xl p-6 transition-all duration-300 hover:border-academy-gold/50 hover:bg-white/10;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #FDFCF0 50%, #D4AF37 100%);
+}
+
+.emerald-gradient {
+  background: linear-gradient(135deg, #064E3B 0%, #022C22 100%);
+}
+
+@keyframes slow-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.float-animation {
+  animation: slow-float 6s ease-in-out infinite;
+}
